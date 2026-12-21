@@ -67,8 +67,6 @@ def remover():
         print("Música não encontrada.")
         
 
-
-
 def menu ():
     while True:
         print("""
