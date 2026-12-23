@@ -3,7 +3,7 @@
 <p align="center">
   <i>One step at a time, one song at a time.</i>
   <br/>
-  🌷 A little project made with curiosity, code and music. 🌷
+   A little project made with curiosity, code and music. 
 </p>
 
 🇧🇷 Português
@@ -41,6 +41,6 @@ There's still a lot to learn and develop!
 <p align="center">
   💌 This project is still under development. This is just the first version!
   <br/>
-  🛠️ Made with Python | 🌱 Always learning and improving
+  🛠️ Made with Python |  Always learning and improving
 </p>
-<sub>🛠️ Feito com Python | 🌱 Sempre aprendendo e evoluindo</sub>
+<sub>🛠️ Feito com Python |  Sempre aprendendo e evoluindo</sub>
